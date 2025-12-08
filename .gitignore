@@ -140,6 +140,8 @@ vite.config.ts.timestamp-*
 
 # example files
 cypress/fixtures/example.json
+cypress/e2e/1-getting-started
+cypress/e2e/2-advanced-examples
 
 # Cypress environment variables file
 cypress.env.json
